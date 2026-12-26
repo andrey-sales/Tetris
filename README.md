@@ -2,9 +2,7 @@
 
 ![Tetris](Tetris.Blazor.GL/wwwroot/thumbnail.png)
 
-Tetris para jogar no navegador, no celular e no desktop. Nasceu como um projeto de aula em XNA (2012) e foi reescrito em C# com [KNI](https://github.com/kniEngine/kni), compatível com a API do MonoGame/XNA e com suporte a **web (WebAssembly + WebGL)** e **desktop**.
-
-**Jogue em [andrey-sales.github.io/Tetris](https://andrey-sales.github.io/Tetris/)**
+Tetris para jogar no navegador, no celular e no desktop. Nasceu como um projeto de aula em XNA (2012).
 
 ## Recursos
 
